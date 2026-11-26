@@ -1,0 +1,55 @@
+{
+  "rubric_version": "1.0.0",
+  "notice": "Training rubric for synthetic lab prioritization only. Scores are preliminary proposals and require human reviewer confirmation using organizational risk appetite.",
+  "likelihood_scale": {
+    "1": "Rare",
+    "2": "Unlikely",
+    "3": "Possible",
+    "4": "Likely",
+    "5": "Almost Certain"
+  },
+  "impact_scale": {
+    "1": "Negligible",
+    "2": "Minor",
+    "3": "Moderate",
+    "4": "Major",
+    "5": "Severe"
+  },
+  "bands": [
+    {"name": "Low", "min": 1, "max": 4},
+    {"name": "Medium", "min": 5, "max": 9},
+    {"name": "High", "min": 10, "max": 15},
+    {"name": "Critical", "min": 16, "max": 25}
+  ],
+  "control_effectiveness_likelihood_reduction": {
+    "none": 0,
+    "partial": 1,
+    "compensating": 1
+  },
+  "finding_defaults": {
+    "CERT-EXPIRY": {
+      "inherent_likelihood": 4,
+      "inherent_impact": 4,
+      "control_effectiveness_when_retest_passes": "partial",
+      "rationale": "Expired third-party assurance for payroll data creates high uncertainty until authentic current evidence is verified."
+    },
+    "ASSURANCE-SCOPE": {
+      "inherent_likelihood": 4,
+      "inherent_impact": 4,
+      "control_effectiveness_when_retest_passes": "partial",
+      "rationale": "Assurance scope excluding the payroll service leaves control coverage unverified; revised scope remains pending report authentication."
+    },
+    "CUSTOMER-MFA": {
+      "inherent_likelihood": 5,
+      "inherent_impact": 5,
+      "control_effectiveness_when_retest_passes": "compensating",
+      "rationale": "Privileged payroll admin access without MFA exposes sensitive employee and bank data; mock retest indicates control enabled pending verification."
+    },
+    "POLICY-CHECK": {
+      "inherent_likelihood": 3,
+      "inherent_impact": 3,
+      "control_effectiveness_when_retest_passes": "partial",
+      "rationale": "Missing or stale vendor access policy weakens governance accountability."
+    }
+  }
+}

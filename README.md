@@ -10,6 +10,12 @@ The assessment runner and dashboard use one explicitly synthetic case with four 
 
 Verification includes automated regression tests, browser checks across all six views and the document reader, three detected seeded assurance gaps with no clean-policy finding, and three detected ITGC exceptions with no clean comparison rows flagged. The [outcome scorecard](output/outcome_scorecard.md) shows the selected assurance-check gaps moving from **3/4 to 1/4**, with both historical access and change exceptions preserved during retesting. These measurements describe the synthetic fixtures rather than production accuracy or real risk reduction.
 
+## Live Dashboard Preview
+
+![Vendor Assurance Desk — HarborPay Demo dashboard](docs/screenshots/harborpay-dashboard.webp)
+
+![Vendor Assurance Desk — Third-party risk evidence packet](docs/screenshots/review.webp)
+
 ## Worked supplier review
 
 The [readable evidence packet](case-study/evidence-packet/README.md) includes original synthetic ISO certificate claims, a SOC 2 Type II-style summary, a management bridge-letter scenario, a customer MFA responsibility and a policy summary. The [due-diligence review](docs/due_diligence_review.md) follows the evidence through scope, period, opinion, exceptions, subservice organizations, customer responsibilities and unresolved questions. It maps all ten control questions to evidence, requested follow-up and accountable roles.
